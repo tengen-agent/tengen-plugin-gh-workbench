@@ -52,7 +52,7 @@ Comment, approve, request changes, mark ready, merge, add labels, close and reop
 ## Development
 
 ```bash
-npm install
-npm run check && npm test && npm run build
-npx tengen-plugin-cli add .        # install the built package into the running Tengen
+pnpm install --frozen-lockfile
+pnpm run check && pnpm run test && pnpm run build
+pnpm exec tengen-plugin-cli add .        # install the built package into the running Tengen
 ```
